@@ -19,6 +19,25 @@
 <img width="737" height="846" alt="image" src="https://github.com/user-attachments/assets/705bb067-a9f2-45d1-99d4-211daa26a971" />
 
 
+## Aufbau
+
+| Datei | Aufgabe |
+| --- | --- |
+| `Main.java` | Spielablauf im Terminal: Deck mischen, Karten austeilen, Eingaben lesen |
+| `Tisch/Deck.java` | Kartenstapel: erzeugen, mischen, ziehen |
+| `Tisch/Cards.java`, `Rank.java`, `Suit.java` | Karte mit Wert und Farbe (Enums) |
+| `Tisch/Player.java` | Spieler mit Handkarten und Chips |
+| `Tisch/PokerRegeln.java`, `HandTyp.java` | Handbewertung: welche Hand gewinnt (Paar, Straße, Flush, ...) |
+
+## Starten
+
+Voraussetzung: Java 17 oder neuer.
+
+```bash
+javac -d out Main.java Tisch/*.java
+java -cp out Main
+```
+
 ## Status
 
 Was wird hier überhaupt gemacht? :
