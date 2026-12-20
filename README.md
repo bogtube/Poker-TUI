@@ -14,9 +14,9 @@
 
 *(Hinweis: Dieses Projekt befindet sich aktuell noch in der Entwicklung. Einige Features sind noch nicht vollständig implementiert.)*
 
-## Foto
+## So sieht eine Runde aus
 
-<img width="737" height="846" alt="image" src="https://github.com/user-attachments/assets/705bb067-a9f2-45d1-99d4-211daa26a971" />
+![Eine Runde vom Pre-Flop bis zum Showdown](docs/runde.gif)
 
 
 ## Aufbau
